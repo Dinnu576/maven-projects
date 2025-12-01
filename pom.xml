@@ -6,6 +6,7 @@
   <groupId>com.dinesh</groupId>
   <artifactId>maven-java-project</artifactId>
   <version>0.0.1-SNAPSHOT</version>
+  <packaging>war</packaging>
 
   <name>maven-java-project</name>
   <!-- FIXME change it to the project's website -->
@@ -84,6 +85,13 @@
           <artifactId>maven-project-info-reports-plugin</artifactId>
           <version>3.6.1</version>
         </plugin>
+        <plugin>
+        <artifactId>maven-war-plugin</artifactId>
+        <version>3.4.0</version>
+        <configuration>
+            <failOnMissingWebXml>false</failOnMissingWebXml>
+        </configuration>
+    </plugin>
       </plugins>
     </pluginManagement>
   </build>
